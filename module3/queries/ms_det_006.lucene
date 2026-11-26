@@ -1,0 +1,1 @@
+(process.executable:*\\vssadmin.exe AND (process.command_line:*delete* AND process.command_line:*shadow*)) OR (process.executable:*\\wmic.exe AND process.command_line:*shadowcopy\ delete*) OR (process.executable:*\\wbadmin.exe AND (process.command_line:*delete* AND process.command_line:*catalog*))
